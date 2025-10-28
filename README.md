@@ -20,7 +20,7 @@ An unsupervised machine learning project that automatically categorizes music tr
 - [Results](#results)
 - [Cluster Insights](#cluster-insights)
 - [Deployment](#deployment)
-- [Future Enhancements](#future-enhancements)
+
 
 ---
 
@@ -96,7 +96,7 @@ amazon-music-clustering/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/amazon-music-clustering.git
+git clone https://github.com/Deepak-Manian/amazon-music-clustering.git
 cd amazon-music-clustering
 ```
 
@@ -257,32 +257,7 @@ The project includes a production-ready **Streamlit app** (`amazon_app.py`) that
 streamlit run amazon_app.py --server.port 8501
 ```
 
----
 
-## 🔮 Future Enhancements
-
-- [ ] Implement hierarchical clustering for dendrogram visualization
-- [ ] Add t-SNE for non-linear dimensionality reduction
-- [ ] Integrate with Spotify API for real-time song analysis
-- [ ] Build recommendation engine based on cluster similarity
-- [ ] Add genre labeling using external music databases
-- [ ] Deploy on cloud platforms (AWS, Heroku, Streamlit Cloud)
-- [ ] Create REST API for cluster prediction
-- [ ] Implement A/B testing for different clustering approaches
-
----
-
-## 📈 Project Evaluation Metrics
-
-| Metric | Description |
-|--------|-------------|
-| **Silhouette Score** | Measures how similar a song is to its own cluster vs. others |
-| **Davies-Bouldin Index** | Measures intra-cluster similarity and inter-cluster differences |
-| **Cluster Visualization** | 2D plots using PCA for interpretability |
-| **Cluster Size Balance** | Evenness and distribution across clusters |
-| **Feature Interpretability** | Clarity of dominant audio features per cluster |
-
----
 
 ## 📚 Skills Demonstrated
 
@@ -316,12 +291,10 @@ This project is licensed under the MIT License.
 
 ## 👤 Author
 
-**Your Name**  
+**Deepak M**  
 *Data Science & Machine Learning Engineer*
-
-- GitHub: [@yourusername](https://github.com/yourusername)
 - LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+
 
 ---
 
